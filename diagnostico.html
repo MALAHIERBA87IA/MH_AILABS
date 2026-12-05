@@ -134,7 +134,7 @@ function showScreen(n){current=n;screens.forEach((s,i)=>s.hidden=i!==n);updatePr
 function val(id){return document.getElementById(id).value.trim()}
 function validate(n){
 if(n===0){if(!val("name")||!val("business")||!val("type")||!val("contact")){alert("Completa tu nombre, negocio, actividad y WhatsApp de contacto.");return false}const digits=val("contact").replace(/\D/g,"");if(digits.length<10||digits.length>15){alert("Revisa tu número de WhatsApp. Incluye lada y al menos 10 dígitos.");return false}}
-if(n===1&&!selected("pains").length){alert("Selecciona al menos un área que quieras mejorar.");return false}
+if(n===1){const chosen=selected("pains");if(!chosen.length){alert("Selecciona al menos un área que quieras mejorar.");return false}const missing=[...document.querySelectorAll('#painQuestions [data-kind="method"],#painQuestions [data-kind="break"]')].some(x=>!x.value.trim());if(missing){alert("Completa cómo gestionas cada área y qué dificultad aparece. Así podremos darte un diagnóstico real, no adivinanzas.");return false}}
 if(n===2){if(!["entry","register","assign","track","close"].some(id=>val(id))){alert("Describe al menos una parte del proceso real para poder mapearlo.");return false}}
 return true;
 }
@@ -164,7 +164,9 @@ if(pains.some(x=>/redes/i.test(x)))steps.push("Definir calendario de contenido y
 if(!steps.length)steps.push("Documentar el proceso actual, asignar responsables y establecer un registro centralizado.");
 }
 const next="El equipo de MH AI LABS debe revisar este levantamiento contigo, confirmar los pasos y el impacto, y después definir el alcance y costo de una solución. No recomendamos desarrollar software hasta validar que el proceso y la necesidad estén claros.";
-return {diagnosis,steps,next};
+const problem=val("problem")||"Hipótesis MH AI LABS: "+diagnosis;
+const goal=val("goal")||(hasCash&&hasTracking?"Tener un registro por vehículo que conecte servicio, responsable, estado y cobro, además de un corte diario confiable.":"Centralizar la información de "+pains.join(", ").toLowerCase()+" y establecer seguimiento claro, responsables y registros consultables.");
+return {diagnosis,steps,next,problem,goal};
 }
 function buildReport(){
 const pains=selected("pains"),impacts=selected("impacts"),map=processMap();
@@ -187,10 +189,10 @@ out+="\n⚙️ *4. MAPA DEL PROCESO ACTUAL (AS-IS)*\n";
 map.forEach((m,i)=>{out+=(i+1)+". *"+m.label+":* "+(m.value||"Pendiente de documentar")+"\n"});
 out+="\nHerramientas mencionadas: "+(val("tools")||"No especificadas")+"\nPunto de pérdida de información: "+(val("handoff")||"No identificado")+"\n";
 out+="\n🚧 *5. IMPACTO OPERATIVO*\n• Frecuencia: "+(val("frequency")||"No especificada")+"\n• Consecuencias: "+(impacts.length?impacts.join(", "):"No especificadas")+"\n";
-out+="\n🎯 *6. PROBLEMA PRIORITARIO*\n"+(val("problem")||"Pendiente de definir")+"\n\n🚀 *7. RESULTADO DESEADO*\n"+(val("goal")||"Pendiente de definir")+"\n• Prioridad: "+(val("priority")||"No especificada")+"\n";
+out+="\n🎯 *6. PROBLEMA PRIORITARIO*\n"+analysis.problem+(val("problem")?"":" (hipótesis por validar)")+"\n\n🚀 *7. RESULTADO DESEADO*\n"+analysis.goal+(val("goal")?"":" (objetivo propuesto por MH AI LABS)")+"\n• Prioridad: "+(val("priority")||"No especificada")+"\n";
 out+="\n🧠 *8. DIAGNÓSTICO Y RECOMENDACIÓN MH AI LABS*\n"+analysis.diagnosis+"\n\n*Solución que recomendamos explorar:*\n"+analysis.steps.map((x,i)=>(i+1)+". "+x).join("\n")+"\n\n*SIGUIENTE PASO:* "+analysis.next+"\n";
 out+="\n📌 *9. INFORMACIÓN PENDIENTE*\n";
-const pending=[];if(unknown.length)pending.push("Etapas del flujo: "+unknown.join(", "));if(!val("problem"))pending.push("Problema prioritario");if(!val("goal"))pending.push("Resultado deseado");if(!val("frequency"))pending.push("Frecuencia del problema");if(!val("priority"))pending.push("Nivel de prioridad");
+const pending=[];if(unknown.length)pending.push("Etapas del flujo: "+unknown.join(", "));if(!val("frequency"))pending.push("Frecuencia del problema");if(!val("priority"))pending.push("Nivel de prioridad");
 out+=(pending.length?pending.map(x=>"• "+x).join("\n"):"• Sin pendientes críticos declarados.")+"\n";
 out+="\n*SIGUIENTE PASO RECOMENDADO*\nValidar el flujo con el responsable, cuantificar el impacto y definir una mejora viable antes de seleccionar herramientas o automatizaciones.\n";
 out+="\nMH AI LABS\n*Primero encontramos el problema. Después construimos la solución.*";
