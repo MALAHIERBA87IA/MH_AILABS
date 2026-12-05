@@ -1,98 +1,187 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-MX">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#F5F5F0">
-<meta name="description" content="Diagnóstico de cuello de botella para negocios · MH AI LABS.">
+<meta name="description" content="Diagnóstico operativo interactivo para negocios · MH AI LABS.">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://mh-ailabs.vercel.app/diagnostico.html">
-<title>Diagnóstico · MH AI LABS</title>
+<title>Misión 001 · Diagnóstico operativo | MH AI LABS</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>:root{--bg:#F5F5F0;--panel:#FFFFFF;--line:#DADDD8;--ink:#071426;--muted:#727B88;--blue:#2457D6;--lime:#C4F542;--night:#071426;--font-display:"Space Grotesk",Arial,sans-serif;--font-mono:"IBM Plex Mono",ui-monospace,monospace}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-display);-webkit-font-smoothing:antialiased}.wrap{width:min(760px,calc(100% - 32px));margin:auto;padding:28px 0 54px}.brand{display:flex;align-items:center;gap:12px;margin-bottom:22px}.mark{width:48px;height:48px;display:grid;place-items:center;background:var(--night);color:var(--lime);font-weight:700;letter-spacing:-.1em}.brand b{font-size:1.05rem;letter-spacing:-.04em}.brand small{display:block;color:var(--muted);margin-top:3px;font:500 .65rem var(--font-mono);letter-spacing:.04em}.hero,.form{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:clamp(20px,4vw,30px)}.eyebrow,.step{color:var(--blue);font:500 .68rem var(--font-mono);letter-spacing:.09em;text-transform:uppercase}.hero h1{max-width:13ch;font-size:clamp(2.6rem,9vw,5.4rem);line-height:.9;letter-spacing:-.08em;margin:14px 0 18px;font-weight:600}.hero h1 span{color:var(--blue)}.hero p{color:#4d5969;line-height:1.7}.motto{margin-top:20px;border-left:3px solid var(--blue);padding:13px 15px;background:#F1F2EC;font-weight:600}.form{margin-top:14px}.form h2{font-size:1.45rem;letter-spacing:-.05em;margin:7px 0 18px}label.field{display:block;font-size:.84rem;font-weight:600;margin:17px 0 7px}input,select,textarea{width:100%;background:#fff;color:var(--ink);border:1px solid #C8CEC8;border-radius:9px;padding:13px;font:inherit}input:focus,select:focus,textarea:focus{outline:3px solid rgba(36,87,214,.18);border-color:var(--blue)}textarea{min-height:105px;resize:vertical}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:9px}.choice{display:flex;gap:9px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:10px;background:#F8F8F4;font-size:.82rem;cursor:pointer}.choice:has(input:checked){border-color:var(--blue);background:#EEF2FF}.choice input{width:auto;margin-top:2px;accent-color:var(--blue)}.hint{font-size:.72rem;color:var(--muted);margin-top:8px;line-height:1.5}.dynamic{display:none}.dynamic.show{display:block}.actions{display:grid;gap:9px;margin-top:20px}button{border:0;border-radius:9px;padding:15px;font:600 .72rem var(--font-mono);letter-spacing:.04em;cursor:pointer;min-height:48px}.primary{background:var(--blue);color:#fff}.primary:hover{background:#1748bd}.secondary{background:transparent;color:var(--blue);border:1px solid rgba(36,87,214,.4)}.result{display:none;margin-top:14px;border:1px solid rgba(36,87,214,.3);padding:14px;border-radius:10px;color:#344054;line-height:1.6;font-size:.82rem;background:#F5F7FF}.result.show{display:block}.result strong{color:var(--blue)}.footer{text-align:center;color:var(--muted);font:500 .62rem var(--font-mono);margin-top:20px;letter-spacing:.06em;line-height:1.8}@media(max-width:560px){.grid,.choices{grid-template-columns:1fr}.hero,.form{padding:19px}.wrap{padding-top:18px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+<style>
+:root{--bg:#F5F5F0;--panel:#fff;--line:#DADDD8;--ink:#071426;--muted:#727B88;--blue:#2457D6;--lime:#C4F542;--night:#071426;--display:"Space Grotesk",Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--display);-webkit-font-smoothing:antialiased}.wrap{width:min(820px,calc(100% - 32px));margin:auto;padding:22px 0 54px}.brand{display:flex;align-items:center;gap:12px;margin-bottom:20px}.mark{width:44px;height:44px;display:grid;place-items:center;background:var(--night);color:var(--lime);font-weight:700;letter-spacing:-.1em}.brand b{font-size:1rem;letter-spacing:-.04em}.brand small{display:block;color:var(--muted);margin-top:3px;font:500 .62rem var(--mono);letter-spacing:.05em}.hero,.mission,.panel{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:clamp(19px,4vw,29px)}.hero{position:relative;overflow:hidden;background:var(--night);color:#fff;border-color:var(--night)}.hero:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #2457D655;border-radius:50%;right:-110px;top:-130px;box-shadow:0 0 0 35px #2457D622,0 0 0 70px #2457D611}.eyebrow,.step,.mono{font:500 .66rem var(--mono);letter-spacing:.09em;text-transform:uppercase}.eyebrow{color:var(--lime)}.hero h1{position:relative;z-index:1;max-width:14ch;font-size:clamp(2.5rem,9vw,4.8rem);line-height:.91;letter-spacing:-.08em;margin:15px 0}.hero h1 span{color:var(--lime)}.hero p{position:relative;z-index:1;max-width:620px;color:#C5CCD7;line-height:1.65;font-size:.94rem}.hero .motto{position:relative;z-index:1;margin-top:18px;border-left:3px solid var(--lime);padding:10px 13px;background:#ffffff0d;font-weight:600;font-size:.88rem}.mission{margin-top:12px;padding:16px 19px}.mission-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.mission-name{font:600 .68rem var(--mono);letter-spacing:.06em}.xp{color:var(--blue);font:600 .68rem var(--mono)}.track{height:7px;background:#E9ECE7;border-radius:9px;overflow:hidden;margin:12px 0 8px}.track span{display:block;height:100%;width:0;background:var(--blue);border-radius:9px;transition:width .3s}.progress-meta{display:flex;justify-content:space-between;color:var(--muted);font:500 .61rem var(--mono)}.panel{margin-top:12px}.panel[hidden],.screen[hidden]{display:none}.step{color:var(--blue)}h2{font-size:clamp(1.4rem,5vw,2rem);letter-spacing:-.06em;line-height:1.05;margin:8px 0 9px}.intro{color:#596474;line-height:1.6;font-size:.88rem;margin:0 0 18px}.field{display:block;font-size:.82rem;font-weight:650;margin:17px 0 7px}input,select,textarea{width:100%;background:#fff;color:var(--ink);border:1px solid #C8CEC8;border-radius:9px;padding:12px;font:inherit;font-size:.88rem;min-height:46px}textarea{min-height:92px;resize:vertical;line-height:1.5}input:focus,select:focus,textarea:focus{outline:3px solid #2457D626;border-color:var(--blue)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:9px}.choice{display:flex;gap:9px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:10px;background:#F8F8F4;font-size:.8rem;cursor:pointer;line-height:1.35}.choice:has(input:checked){border-color:var(--blue);background:#EEF2FF}.choice input{width:17px;min-height:17px;height:17px;margin:1px 0 0;accent-color:var(--blue);flex:0 0 auto}.hint{font-size:.72rem;color:var(--muted);margin-top:8px;line-height:1.5}.dynamic-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dynamic-card{padding:12px;border:1px solid var(--line);border-radius:10px;background:#FAFAF7}.dynamic-card .field{margin-top:4px}.dynamic-card select,.dynamic-card textarea{font-size:.8rem}.flow-list{display:grid;gap:10px}.flow-item{display:grid;grid-template-columns:32px 1fr;gap:10px;align-items:start}.flow-num{width:28px;height:28px;display:grid;place-items:center;background:var(--night);color:var(--lime);font:600 .68rem var(--mono);border-radius:50%;margin-top:4px}.flow-item .field{margin:0 0 6px}.flow-item textarea{min-height:66px}.actions{display:flex;gap:9px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}button{border:0;border-radius:9px;padding:13px 17px;font:600 .69rem var(--mono);letter-spacing:.035em;cursor:pointer;min-height:46px}.primary{background:var(--blue);color:#fff;flex:1}.primary:hover{background:#1748bd}.secondary{background:transparent;color:var(--blue);border:1px solid #2457D666}.back{background:#EEF0EC;color:var(--ink)}button:disabled{opacity:.4;cursor:not-allowed}.result{display:none;margin-top:14px;border:1px solid #2457D655;padding:16px;border-radius:12px;background:#F1F4FF;line-height:1.6;font-size:.84rem}.result.show{display:block}.result h3{margin:0 0 6px;color:var(--blue);font-size:1.35rem;letter-spacing:-.04em}.result p{margin:6px 0;color:#465266}.result-actions{display:grid;gap:8px;margin-top:14px}.result-actions a{text-align:center;text-decoration:none}.result-actions .primary{display:block;padding:14px;border-radius:9px;font:600 .7rem var(--mono)}.note{font-size:.7rem;color:var(--muted);line-height:1.5;margin-top:12px}.footer{text-align:center;color:var(--muted);font:500 .6rem var(--mono);margin-top:20px;letter-spacing:.06em;line-height:1.8}.required{color:var(--blue)}@media(max-width:560px){.grid,.choices,.dynamic-grid{grid-template-columns:1fr}.hero,.panel{padding:19px}.wrap{padding-top:16px}.actions button{width:100%}.mission{padding:14px}.hero h1{font-size:clamp(2.6rem,13vw,4rem)}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
 </head>
 <body>
 <main class="wrap">
-<header class="brand"><div class="mark">MH</div><div><b>MH AI LABS</b><small>Laboratorio de Imagen + Tecnología · Veracruz</small></div></header>
-
+<header class="brand"><div class="mark">MH</div><div><b>MH AI LABS</b><small>LABORATORIO DE TECNOLOGÍA APLICADA · VERACRUZ</small></div></header>
 <section class="hero">
-<div class="eyebrow">DIAGNÓSTICO PARA NEGOCIOS</div>
-<h1>Primero encontramos el problema.<br><span>Después construimos.</span></h1>
-<p>No llegamos con un paquete prefabricado. Queremos entender dónde tu negocio pierde tiempo, dinero, clientes o control y detectar si podemos ayudarte con diseño, tecnología, automatización o IA.</p>
-<div class="motto">Tú conoces tu negocio. Nosotros buscamos el cuello de botella.</div>
+<div class="eyebrow">BUSINESS QUEST / MISIÓN 001</div>
+<h1>Tu negocio tiene un sistema.<br><span>Vamos a descubrirlo.</span></h1>
+<p>Cuéntanos cómo entra el trabajo, quién lo realiza, dónde se registra y cómo termina. Vamos a detectar fricciones reales antes de recomendar herramientas.</p>
+<div class="motto">No necesitas saber de tecnología. Necesitamos entender cómo trabajas.</div>
 </section>
-
-<form class="form" id="form">
-<div class="step">01 · TU NEGOCIO</div><h2>Cuéntanos lo básico</h2>
+<section class="mission" aria-label="Progreso del diagnóstico">
+<div class="mission-top"><span class="mission-name">PROGRESO DE MISIÓN</span><span class="xp" id="xp">0 / 400 XP</span></div>
+<div class="track"><span id="bar"></span></div>
+<div class="progress-meta"><span id="stepLabel">ETAPA 01 DE 04</span><span id="percent">0%</span></div>
+</section>
+<form id="diagnostic" novalidate>
+<section class="panel screen" data-screen="0">
+<div class="step">01 / IDENTIDAD</div><h2>Primero, ubicamos tu operación.</h2><p class="intro">Lo básico para entender el contexto. No te vamos a pedir datos que no necesitamos.</p>
 <div class="grid">
-<div><label class="field" for="name">Tu nombre</label><input id="name" required placeholder="Ej. Carlos"></div>
-<div><label class="field" for="business">Nombre del negocio</label><input id="business" required placeholder="Ej. El Carboncito"></div>
+<div><label class="field" for="name">Tu nombre <span class="required">*</span></label><input id="name" autocomplete="name" required placeholder="Ej. Marco"></div>
+<div><label class="field" for="business">Nombre del negocio <span class="required">*</span></label><input id="business" required placeholder="Ej. Autolavado El Rápido"></div>
 </div>
-<label class="field" for="type">¿Qué tipo de negocio tienes?</label>
-<select id="type" required><option value="">Selecciona</option><option>Restaurante / Taquería / Comida</option><option>Bar / Micheladas</option><option>Comercio / Tienda</option><option>Servicio</option><option>Taller / Automotriz</option><option>Profesional / Independiente</option><option>Otro</option></select>
-
-<div class="step" style="margin-top:28px">02 · EL CUELLO DE BOTELLA</div><h2>¿Dónde sientes más presión?</h2>
-<div class="choices">
-<label class="choice"><input type="checkbox" value="Pedidos"><span>📲 Pedidos y atención</span></label>
-<label class="choice"><input type="checkbox" value="Caja / cobros"><span>💰 Caja, cobros y ventas</span></label>
-<label class="choice"><input type="checkbox" value="Inventario"><span>📦 Inventario e insumos</span></label>
-<label class="choice"><input type="checkbox" value="Clientes"><span>👥 Clientes y seguimiento</span></label>
-<label class="choice"><input type="checkbox" value="Menú / precios"><span>🧾 Menú y precios</span></label>
-<label class="choice"><input type="checkbox" value="Redes / contenido"><span>📸 Redes y contenido</span></label>
-<label class="choice"><input type="checkbox" value="Organización"><span>🧠 Organización</span></label>
-<label class="choice"><input type="checkbox" value="Otro"><span>🔎 Otro problema</span></label>
+<label class="field" for="type">Actividad principal <span class="required">*</span></label>
+<select id="type" required><option value="">Selecciona una opción</option><option>Restaurante / Taquería / Comida</option><option>Bar / Micheladas</option><option>Comercio / Tienda</option><option>Servicio</option><option>Taller / Automotriz</option><option>Profesional / Independiente</option><option>Otro</option></select>
+<div class="grid">
+<div><label class="field" for="team">¿Cuántas personas participan en la operación?</label><select id="team"><option value="">Selecciona</option><option>Solo yo</option><option>2 a 3</option><option>4 a 6</option><option>7 a 10</option><option>Más de 10</option></select></div>
+<div><label class="field" for="volume">¿Cuánto trabajo atienden normalmente?</label><select id="volume"><option value="">Selecciona</option><option>1 a 5 servicios / pedidos al día</option><option>6 a 15 al día</option><option>16 a 30 al día</option><option>Más de 30 al día</option><option>Varía mucho</option></select></div>
 </div>
-<div class="hint">Puedes elegir más de uno. No hay respuesta correcta.</div>
-<div id="dynamic" class="dynamic"></div>
-
-<label class="field" for="problem">🎯 Si mañana pudiéramos quitarte UN problema del negocio, ¿cuál sería?</label>
-<textarea id="problem" placeholder="Ej. Quiero saber exactamente cuánto vendí y cuánto debería tener en caja..."></textarea>
-<label class="field" for="goal">¿Qué te gustaría mejorar?</label>
-<textarea id="goal" placeholder="Cuéntanos qué te gustaría que funcionara mejor."></textarea>
-
-<div class="actions"><button class="primary" type="submit">ENVIAR MI DIAGNÓSTICO →</button><button class="secondary" type="button" id="copy">COPIAR RESPUESTAS</button></div>
-<div id="result" class="result"><strong>Diagnóstico preparado.</strong><br><span id="resultText"></span></div>
+<div class="actions"><span></span><button class="primary next" type="button">COMENZAR MISIÓN →</button></div>
+</section>
+<section class="panel screen" data-screen="1" hidden>
+<div class="step">02 / DETECTAR FRICCIONES</div><h2>¿Dónde se atora el trabajo?</h2><p class="intro">Selecciona las áreas que hoy te generan presión. Después haremos preguntas concretas sobre esas áreas.</p>
+<div class="choices" id="pains">
+<label class="choice"><input type="checkbox" value="Pedidos y atención"><span>Pedidos y atención al cliente</span></label>
+<label class="choice"><input type="checkbox" value="Caja y cobros"><span>Caja, cobros y ventas</span></label>
+<label class="choice"><input type="checkbox" value="Inventario e insumos"><span>Inventario e insumos</span></label>
+<label class="choice"><input type="checkbox" value="Clientes y seguimiento"><span>Clientes y seguimiento</span></label>
+<label class="choice"><input type="checkbox" value="Agenda y citas"><span>Agenda y citas</span></label>
+<label class="choice"><input type="checkbox" value="Personal y asignación"><span>Personal y asignación de tareas</span></label>
+<label class="choice"><input type="checkbox" value="Administración y reportes"><span>Administración y reportes</span></label>
+<label class="choice"><input type="checkbox" value="Redes y contenido"><span>Redes y contenido</span></label>
+<label class="choice"><input type="checkbox" value="Otro problema"><span>Otro problema</span></label>
+</div>
+<div id="painQuestions"></div>
+<div class="actions"><button class="back" type="button">← REGRESAR</button><button class="primary next" type="button">MAPEAR MI OPERACIÓN →</button></div>
+</section>
+<section class="panel screen" data-screen="2" hidden>
+<div class="step">03 / MAPA DEL PROCESO REAL</div><h2>Reconstruyamos cómo sucede.</h2><p class="intro">Piensa en un trabajo normal, desde que alguien solicita algo hasta que queda terminado y cobrado. Describe lo que realmente pasa, no lo que debería pasar.</p>
+<label class="field" for="entry">1. ¿Cómo comienza el trabajo? ¿Cómo llega el cliente o la solicitud?</label><textarea id="entry" placeholder="Ej. El cliente llega en su vehículo, pregunta por los paquetes y solicita un lavado..."></textarea>
+<label class="field" for="register">2. ¿Dónde y cómo registran lo que se pidió?</label><textarea id="register" placeholder="Ej. Se apunta en una libreta, se manda mensaje al encargado o se recuerda de palabra..."></textarea>
+<label class="field" for="assign">3. ¿Quién realiza el trabajo y cómo sabe qué debe hacer?</label><textarea id="assign" placeholder="Ej. El encargado asigna los vehículos a los lavadores verbalmente..."></textarea>
+<label class="field" for="track">4. ¿Cómo saben qué está pendiente, en proceso o terminado?</label><textarea id="track" placeholder="Ej. Se pregunta directamente al personal o se revisa el área..."></textarea>
+<label class="field" for="close">5. ¿Cómo se entrega, cobra y cierra la operación?</label><textarea id="close" placeholder="Ej. El cliente paga en efectivo, se anota el cobro en una libreta y se entrega el vehículo..."></textarea>
+<label class="field" for="tools">¿Qué herramientas utilizan durante el proceso?</label><input id="tools" placeholder="Ej. WhatsApp, llamadas, libreta, Excel, terminal, sistema...">
+<label class="field" for="handoff">¿En qué momento se pierde más información o se generan confusiones?</label><textarea id="handoff" placeholder="Ej. Cuando hay varios pedidos al mismo tiempo y no queda claro quién ya pagó..."></textarea>
+<div class="actions"><button class="back" type="button">← REGRESAR</button><button class="primary next" type="button">CALCULAR IMPACTO →</button></div>
+</section>
+<section class="panel screen" data-screen="3" hidden>
+<div class="step">04 / IMPACTO Y OBJETIVO</div><h2>¿Qué cambiaría el juego?</h2><p class="intro">Con esto distinguimos una molestia ocasional de un problema que realmente vale la pena resolver.</p>
+<label class="field" for="frequency">¿Con qué frecuencia ocurre el principal problema?</label><select id="frequency"><option value="">Selecciona</option><option>Todos los días</option><option>Varias veces por semana</option><option>Una vez por semana</option><option>De vez en cuando</option><option>No estoy seguro</option></select>
+<label class="field" for="impact">¿Qué consecuencia provoca?</label><div class="choices" id="impacts">
+<label class="choice"><input type="checkbox" value="Pérdida de tiempo"><span>Pérdida de tiempo</span></label><label class="choice"><input type="checkbox" value="Dinero o cobros sin controlar"><span>Dinero o cobros sin controlar</span></label><label class="choice"><input type="checkbox" value="Errores y retrabajo"><span>Errores y retrabajo</span></label><label class="choice"><input type="checkbox" value="Clientes inconformes o perdidos"><span>Clientes inconformes o perdidos</span></label><label class="choice"><input type="checkbox" value="Falta de información para decidir"><span>Falta de información para decidir</span></label><label class="choice"><input type="checkbox" value="Sobrecarga del personal"><span>Sobrecarga del personal</span></label></div>
+<label class="field" for="problem">Si pudieras eliminar un solo problema, ¿cuál sería?</label><textarea id="problem" placeholder="Descríbelo con tus palabras..."></textarea>
+<label class="field" for="goal">¿Cómo se vería un negocio funcionando mejor para ti?</label><textarea id="goal" placeholder="Ej. Tener todos los pedidos registrados, saber quién está atendiendo cada vehículo y cerrar caja sin dudas..."></textarea>
+<label class="field" for="priority">¿Qué tan urgente es resolverlo?</label><select id="priority"><option value="">Selecciona</option><option>Urgente: afecta la operación todos los días</option><option>Importante: quiero resolverlo pronto</option><option>Exploratorio: quiero conocer opciones</option></select>
+<div class="actions"><button class="back" type="button">← REGRESAR</button><button class="primary" id="finish" type="submit">COMPLETAR MISIÓN · +400 XP</button></div>
+</section>
 </form>
-<div class="footer">MH AI LABS · LA BENDITA ZONA NORTE · VERACRUZ<br>TECNOLOGÍA + DISEÑO + ESTRATEGIA</div>
+<section class="result" id="result" aria-live="polite">
+<div class="eyebrow">MISSION COMPLETE / MISIÓN 001</div><h3>Diagnóstico preparado.</h3><p id="resultSummary"></p><p><strong>400 XP obtenidos · Insignia: Explorador de procesos</strong></p>
+<div class="result-actions"><a class="primary" id="whatsapp" href="#" target="_blank" rel="noopener noreferrer">ENVIAR DIAGNÓSTICO POR WHATSAPP ↗</a><button class="secondary" id="copy" type="button">COPIAR REPORTE</button></div>
+<p class="note">WhatsApp abrirá el mensaje completo para que puedas revisarlo y enviarlo. El diagnóstico no se transmite automáticamente ni se guarda en una base de datos.</p>
+</section>
+<div class="footer">MH AI LABS · LA BENDITA ZONA NORTE · VERACRUZ<br>PRIMERO ENCONTRAMOS EL PROBLEMA. DESPUÉS CONSTRUIMOS LA SOLUCIÓN.</div>
 </main>
 <script>
+(function(){
 const WA="522296053176";
-const follow={
-"Pedidos":["¿Cómo reciben principalmente los pedidos?",["WhatsApp","Facebook / Instagram","Teléfono","Presencial","Varias formas"]],
-"Caja / cobros":["¿Cómo registran actualmente las ventas y el dinero de caja?",["Libreta","Excel","Sistema","Calculadora / memoria","No llevamos un registro fijo"]],
-"Inventario":["¿Cómo controlan actualmente el inventario?",["Libreta","Excel","Sistema","Revisión visual","No tenemos control fijo"]],
-"Clientes":["¿Tienen alguna forma de identificar a sus clientes frecuentes?",["Sí, tenemos una base","Solo WhatsApp","Solo redes","De memoria","No"]],
-"Menú / precios":["¿Con qué frecuencia cambian productos, precios o promociones?",["Casi nunca","Cada pocos meses","Cada mes","Muy seguido","Depende de temporada"]],
-"Redes / contenido":["¿Qué les cuesta más de sus redes?",["Crear contenido","Publicar con constancia","Diseñar","Grabar / editar videos","Conseguir clientes"]],
-"Organización":["¿Qué parte de la operación se desordena más?",["Pedidos","Personal","Compras","Ventas","Todo está repartido"]],
-"Otro":["Cuéntanos brevemente qué otro problema detectas.",[]]
+const screens=[...document.querySelectorAll(".screen")];
+const bar=document.getElementById("bar"),xp=document.getElementById("xp"),stepLabel=document.getElementById("stepLabel"),percent=document.getElementById("percent");
+let current=0,report="";
+const painMeta={
+"Pedidos y atención":{ask:"¿Cómo reciben y registran actualmente los pedidos?",opts:["WhatsApp","Facebook / Instagram","Teléfono","Presencial","Varias formas","Sistema o plataforma"],breakAsk:"¿Qué suele salir mal?",breakOpts:["Se pierde información","Se duplican pedidos","No queda claro quién atiende","Se responde tarde","No hay seguimiento","Otro"]},
+"Caja y cobros":{ask:"¿Cómo registran ventas, pagos y movimientos de caja?",opts:["Libreta","Excel","Sistema de punto de venta","Calculadora / memoria","Terminal y comprobantes","No hay registro fijo"],breakAsk:"¿Qué dificultad aparece con más frecuencia?",breakOpts:["No cuadra la caja","No se identifica quién pagó","Se olvidan cobros","No hay corte diario claro","No se distinguen ventas y gastos","Otro"]},
+"Inventario e insumos":{ask:"¿Cómo controlan existencias y consumos?",opts:["Libreta","Excel","Sistema","Revisión visual","Conteo periódico","No hay control fijo"],breakAsk:"¿Qué problema ocurre?",breakOpts:["Faltan productos","Hay compras de más","No se registran consumos","No sabemos qué reponer","Merma o caducidad","Otro"]},
+"Clientes y seguimiento":{ask:"¿Dónde guardan los datos y el historial de clientes?",opts:["WhatsApp","Agenda / libreta","Excel","CRM o sistema","Redes sociales","No se registra"],breakAsk:"¿Qué se dificulta?",breakOpts:["Olvidamos dar seguimiento","No encontramos conversaciones","No sabemos quién es cliente frecuente","Se pierden oportunidades","No medimos la recurrencia","Otro"]},
+"Agenda y citas":{ask:"¿Cómo organizan citas, turnos o reservaciones?",opts:["WhatsApp","Llamadas","Agenda física","Calendario digital","Sistema de citas","No hay agenda fija"],breakAsk:"¿Qué suele pasar?",breakOpts:["Se empalman horarios","Hay inasistencias","Se olvidan citas","No se confirma asistencia","No sabemos la disponibilidad","Otro"]},
+"Personal y asignación":{ask:"¿Cómo reparten tareas y comunican pendientes?",opts:["Verbalmente","Grupo de WhatsApp","Pizarra / libreta","Excel","Sistema de tareas","Cada quien se organiza"],breakAsk:"¿Dónde se atora?",breakOpts:["No queda claro el responsable","Se duplican tareas","No se sabe el avance","Hay tiempos muertos","Depende demasiado de una persona","Otro"]},
+"Administración y reportes":{ask:"¿Cómo reúnen la información para revisar el negocio?",opts:["Libreta y cuentas manuales","Excel","Sistema administrativo","Reportes de plataformas","Contador / externo","No se generan reportes"],breakAsk:"¿Qué información cuesta obtener?",breakOpts:["Ventas e ingresos","Gastos y utilidad","Productividad","Historial de operaciones","Resultados por periodo","Otro"]},
+"Redes y contenido":{ask:"¿Cómo planean y producen el contenido?",opts:["Improvisamos publicaciones","Calendario / agenda","Diseño propio","Terceros / agencia","Herramientas con IA","Publicamos poco o nada"],breakAsk:"¿Qué frena los resultados?",breakOpts:["Falta de tiempo","Falta de ideas","Diseño inconsistente","No llegan consultas","No medimos resultados","Otro"]},
+"Otro problema":{ask:"Describe el área o proceso que te preocupa.",opts:[],breakAsk:"¿Qué sucede actualmente?",breakOpts:[]}
 };
-const dyn=document.getElementById("dynamic");
-document.querySelectorAll('.choice input').forEach(x=>x.addEventListener('change',render));
-function render(){
- const selected=[...document.querySelectorAll('.choice input:checked')].map(x=>x.value);
- dyn.innerHTML='';
- selected.forEach((key,i)=>{
-   const f=follow[key], id='f'+i;
-   const control=f[1].length?'<select id="'+id+'" data-topic="'+key+'"><option value="">Selecciona</option>'+f[1].map(v=>'<option>'+v+'</option>').join('')+'</select>':'<textarea id="'+id+'" data-topic="'+key+'" placeholder="Escríbelo con tus palabras..."></textarea>';
-   dyn.insertAdjacentHTML('beforeend','<label class="field">'+f[0]+'</label>'+control);
- });
- dyn.classList.toggle('show',selected.length>0);
+function selected(id){return [...document.querySelectorAll("#"+id+" input:checked")].map(x=>x.value)}
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function renderPainQuestions(){
+const host=document.getElementById("painQuestions");host.innerHTML="";
+selected("pains").forEach((key,i)=>{
+const meta=painMeta[key],id="pain_"+i;
+let html='<article class="dynamic-card"><div class="mono">'+esc(key)+'</div><label class="field" for="'+id+'_method">'+esc(meta.ask)+'</label>';
+if(meta.opts.length){html+='<select id="'+id+'_method" data-pain="'+esc(key)+'" data-kind="method"><option value="">Selecciona</option>'+meta.opts.map(v=>'<option>'+esc(v)+'</option>').join("")+'</select>'}
+else{html+='<textarea id="'+id+'_method" data-pain="'+esc(key)+'" data-kind="method" placeholder="Describe cómo lo hacen..."></textarea>'}
+html+='<label class="field" for="'+id+'_break">'+esc(meta.breakAsk)+'</label>';
+if(meta.breakOpts.length){html+='<select id="'+id+'_break" data-pain="'+esc(key)+'" data-kind="break"><option value="">Selecciona</option>'+meta.breakOpts.map(v=>'<option>'+esc(v)+'</option>').join("")+'</select>'}
+else{html+='<textarea id="'+id+'_break" data-pain="'+esc(key)+'" data-kind="break" placeholder="Describe qué dificultad aparece..."></textarea>'}
+html+='<label class="field" for="'+id+'_owner">¿Quién se encarga?</label><input id="'+id+'_owner" data-pain="'+esc(key)+'" data-kind="owner" placeholder="Ej. Recepción, encargado, yo..."></article>';
+host.insertAdjacentHTML("beforeend",html);
+});
 }
-function collect(){
- const pains=[...document.querySelectorAll('.choice input:checked')].map(x=>x.value);
- const extra=[...dyn.querySelectorAll('[data-topic]')].filter(x=>x.value).map(x=>'• '+x.dataset.topic+': '+x.value).join('\n');
- return {name:document.getElementById('name').value,business:document.getElementById('business').value,type:document.getElementById('type').value,pains,extra,problem:document.getElementById('problem').value,goal:document.getElementById('goal').value};
+function updateProgress(){
+const pct=Math.round(((current+1)/4)*100);bar.style.width=pct+"%";xp.textContent=(current*100)+" / 400 XP";stepLabel.textContent="ETAPA 0"+(current+1)+" DE 04";percent.textContent=pct+"%";
 }
-function message(d){
- return '🔔 NUEVO DIAGNÓSTICO · MH AI LABS\n\n👤 Nombre: '+d.name+'\n🏪 Negocio: '+d.business+'\n🏷️ Tipo: '+d.type+'\n\n🔎 CUELLOS DE BOTELLA\n'+(d.pains.length?d.pains.map(x=>'• '+x).join('\n'):'• No seleccionado')+'\n\n📋 RESPUESTAS\n'+(d.extra||'Sin respuestas adicionales.')+'\n\n🎯 PROBLEMA QUE QUIERE ELIMINAR\n'+(d.problem||'No respondió.')+'\n\n🚀 OBJETIVO\n'+(d.goal||'No respondió.')+'\n\nMH AI LABS\nPrimero encontramos el problema. Después construimos la solución.';
+function showScreen(n){current=n;screens.forEach((s,i)=>s.hidden=i!==n);updateProgress();window.scrollTo({top:0,behavior:"smooth"})}
+function val(id){return document.getElementById(id).value.trim()}
+function validate(n){
+if(n===0){if(!val("name")||!val("business")||!val("type")){alert("Completa tu nombre, negocio y actividad principal.");return false}}
+if(n===1&&!selected("pains").length){alert("Selecciona al menos un área que quieras mejorar.");return false}
+if(n===2){if(!["entry","register","assign","track","close"].some(id=>val(id))){alert("Describe al menos una parte del proceso real para poder mapearlo.");return false}}
+return true;
 }
-function show(msg){document.getElementById('result').classList.add('show');document.getElementById('resultText').textContent=msg;}
-document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const d=collect();if(!d.name||!d.business||!d.type){alert('Completa nombre, negocio y tipo de negocio.');return}show('Abriendo WhatsApp con tus respuestas listas para enviar.');window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(message(d)),'_blank')});
-document.getElementById('copy').addEventListener('click',async()=>{const d=collect();const msg=message(d);try{await navigator.clipboard.writeText(msg);show('Las respuestas fueron copiadas. Ya puedes pegarlas en WhatsApp o Messenger.')}catch{alert(msg)}});
+function processMap(){
+return [["Entrada de solicitud","entry"],["Registro del pedido o servicio","register"],["Asignación del trabajo","assign"],["Seguimiento y estado","track"],["Entrega, cobro y cierre","close"]].map(([label,id])=>({label,value:val(id)}));
+}
+function buildReport(){
+const pains=selected("pains"),impacts=selected("impacts"),map=processMap();
+const details=pains.map((p,i)=>{const fields=[...document.querySelectorAll('[data-pain="'+p+'"]')];return {pain:p,method:(fields.find(x=>x.dataset.kind==="method")||{}).value||"",breakdown:(fields.find(x=>x.dataset.kind==="break")||{}).value||"",owner:(fields.find(x=>x.dataset.kind==="owner")||{}).value||""}});
+const filled=map.filter(x=>x.value);
+const unknown=map.filter(x=>!x.value).map(x=>x.label);
+const inferred=[];
+if(details.some(x=>/libreta|memoria|verbal|revisión visual|no hay|no se registra/i.test(x.method)))inferred.push("Dependencia de registros manuales o información no centralizada");
+if(details.some(x=>/se pierde|se duplic|no queda claro|no hay seguimiento|tarde|no se sabe/i.test(x.breakdown)))inferred.push("Riesgo de pérdida de información, duplicidad o falta de seguimiento");
+if(impacts.includes("Dinero o cobros sin controlar"))inferred.push("Necesidad de mejorar trazabilidad de ingresos y cobros");
+if(impacts.includes("Sobrecarga del personal"))inferred.push("Posible concentración de tareas o dependencia de personas clave");
+const status=(v)=>v?"Identificado":"Pendiente de documentar";
+let out="🔔 *NUEVO DIAGNÓSTICO OPERATIVO · MH AI LABS*\\n";
+out+="━━━━━━━━━━━━━━━━━━━━\\n\\n👤 *1. IDENTIDAD DEL NEGOCIO*\\n• Responsable: "+val("name")+"\\n• Negocio: "+val("business")+"\\n• Actividad: "+val("type")+"\\n• Equipo: "+(val("team")||"No especificado")+"\\n• Volumen: "+(val("volume")||"No especificado")+"\\n";
+out+="\\n🔎 *2. ÁREAS CON FRICCIÓN*\\n"+pains.map(p=>"• "+p).join("\\n")+"\\n";
+out+="\\n🧰 *3. CÓMO SE TRABAJA HOY*\\n";
+details.forEach(d=>{out+="\\n*"+d.pain+"*\\n• Herramienta / método: "+(d.method||"Pendiente") +"\\n• Dificultad reportada: "+(d.breakdown||"Pendiente")+"\\n• Responsable: "+(d.owner||"No identificado")+"\\n"});
+out+="\\n⚙️ *4. MAPA DEL PROCESO ACTUAL (AS-IS)*\\n";
+map.forEach((m,i)=>{out+=(i+1)+". *"+m.label+":* "+(m.value||"Pendiente de documentar")+"\\n"});
+out+="\\nHerramientas mencionadas: "+(val("tools")||"No especificadas")+"\\nPunto de pérdida de información: "+(val("handoff")||"No identificado")+"\\n";
+out+="\\n🚧 *5. IMPACTO OPERATIVO*\\n• Frecuencia: "+(val("frequency")||"No especificada")+"\\n• Consecuencias: "+(impacts.length?impacts.join(", "):"No especificadas")+"\\n";
+out+="\\n🎯 *6. PROBLEMA PRIORITARIO*\\n"+(val("problem")||"Pendiente de definir")+"\\n\\n🚀 *7. RESULTADO DESEADO*\\n"+(val("goal")||"Pendiente de definir")+"\\n• Prioridad: "+(val("priority")||"No especificada")+"\\n";
+out+="\\n🧠 *8. LECTURA PRELIMINAR MH AI LABS*\\n";
+out+=(inferred.length?inferred.map(x=>"• "+x).join("\\n"):"• Aún no hay evidencia suficiente para establecer patrones.")+"\\n";
+out+="\\n📌 *9. INFORMACIÓN PENDIENTE*\\n";
+const pending=[];if(unknown.length)pending.push("Etapas del flujo: "+unknown.join(", "));if(!val("problem"))pending.push("Problema prioritario");if(!val("goal"))pending.push("Resultado deseado");if(!val("frequency"))pending.push("Frecuencia del problema");if(!val("priority"))pending.push("Nivel de prioridad");
+out+=(pending.length?pending.map(x=>"• "+x).join("\\n"):"• Sin pendientes críticos declarados.")+"\\n";
+out+="\\n*SIGUIENTE PASO RECOMENDADO*\\nValidar el flujo con el responsable, cuantificar el impacto y definir una mejora viable antes de seleccionar herramientas o automatizaciones.\\n";
+out+="\\nMH AI LABS\\n*Primero encontramos el problema. Después construimos la solución.*";
+return {text:out,pains,filled,inferred,pending};
+}
+document.querySelectorAll(".next").forEach(btn=>btn.addEventListener("click",()=>{if(validate(current)){if(current===1)renderPainQuestions();showScreen(current+1)}}));
+document.querySelectorAll(".back").forEach(btn=>btn.addEventListener("click",()=>showScreen(Math.max(0,current-1))));
+document.querySelectorAll('#pains input').forEach(x=>x.addEventListener("change",renderPainQuestions));
+document.getElementById("diagnostic").addEventListener("submit",e=>{
+e.preventDefault();if(!validate(3))return;
+const r=buildReport();report=r.text;
+document.getElementById("resultSummary").textContent="Se identificaron "+r.pains.length+" área(s) de fricción y "+r.filled.length+" etapa(s) del proceso. "+(r.pending.length?r.pending.length+" dato(s) quedan pendientes.":"El levantamiento inicial está completo.");
+document.getElementById("result").classList.add("show");
+bar.style.width="100%";xp.textContent="400 / 400 XP";stepLabel.textContent="MISIÓN COMPLETADA";percent.textContent="100%";
+document.getElementById("whatsapp").href="https://wa.me/"+WA+"?text="+encodeURIComponent(report);
+document.getElementById("result").scrollIntoView({behavior:"smooth",block:"start"});
+});
+document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(report);document.getElementById("copy").textContent="REPORTE COPIADO ✓"}catch{const t=document.createElement("textarea");t.value=report;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();document.getElementById("copy").textContent="REPORTE COPIADO ✓"}});
+showScreen(0);
+})();
 </script>
 </body>
 </html>
