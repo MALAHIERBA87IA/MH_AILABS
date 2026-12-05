@@ -133,7 +133,7 @@ const pct=Math.round((current/4)*100);bar.style.width=pct+"%";xp.textContent=(cu
 function showScreen(n){current=n;screens.forEach((s,i)=>s.hidden=i!==n);updateProgress();window.scrollTo({top:0,behavior:"smooth"})}
 function val(id){return document.getElementById(id).value.trim()}
 function validate(n){
-if(n===0){if(!val("name")||!val("business")||!val("type")||!val("contact")){alert("Completa tu nombre, negocio, actividad y WhatsApp de contacto.");return false}const digits=val("contact").replace(/\\D/g,"");if(digits.length<10||digits.length>15){alert("Revisa tu número de WhatsApp. Incluye lada y al menos 10 dígitos.");return false}}
+if(n===0){if(!val("name")||!val("business")||!val("type")||!val("contact")){alert("Completa tu nombre, negocio, actividad y WhatsApp de contacto.");return false}const digits=val("contact").replace(/\D/g,"");if(digits.length<10||digits.length>15){alert("Revisa tu número de WhatsApp. Incluye lada y al menos 10 dígitos.");return false}}
 if(n===1&&!selected("pains").length){alert("Selecciona al menos un área que quieras mejorar.");return false}
 if(n===2){if(!["entry","register","assign","track","close"].some(id=>val(id))){alert("Describe al menos una parte del proceso real para poder mapearlo.");return false}}
 return true;
