@@ -13,7 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#F5F5F0;--panel:#fff;--line:#DADDD8;--ink:#071426;--muted:#727B88;--blue:#2457D6;--lime:#C4F542;--night:#071426;--display:"Space Grotesk",Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--display);-webkit-font-smoothing:antialiased}.wrap{width:min(820px,calc(100% - 32px));margin:auto;padding:22px 0 54px}.brand{display:flex;align-items:center;gap:12px;margin-bottom:20px}.mark{width:44px;height:44px;display:grid;place-items:center;background:var(--night);color:var(--lime);font-weight:700;letter-spacing:-.1em}.brand b{font-size:1rem;letter-spacing:-.04em}.brand small{display:block;color:var(--muted);margin-top:3px;font:500 .62rem var(--mono);letter-spacing:.05em}.hero,.mission,.panel{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:clamp(19px,4vw,29px)}.hero{position:relative;overflow:hidden;background:var(--night);color:#fff;border-color:var(--night)}.hero:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #2457D655;border-radius:50%;right:-110px;top:-130px;box-shadow:0 0 0 35px #2457D622,0 0 0 70px #2457D611}.eyebrow,.step,.mono{font:500 .66rem var(--mono);letter-spacing:.09em;text-transform:uppercase}.eyebrow{color:var(--lime)}.hero h1{position:relative;z-index:1;max-width:14ch;font-size:clamp(2.5rem,9vw,4.8rem);line-height:.91;letter-spacing:-.08em;margin:15px 0}.hero h1 span{color:var(--lime)}.hero p{position:relative;z-index:1;max-width:620px;color:#C5CCD7;line-height:1.65;font-size:.94rem}.hero .motto{position:relative;z-index:1;margin-top:18px;border-left:3px solid var(--lime);padding:10px 13px;background:#ffffff0d;font-weight:600;font-size:.88rem}.mission{margin-top:12px;padding:16px 19px}.mission-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.mission-name{font:600 .68rem var(--mono);letter-spacing:.06em}.xp{color:var(--blue);font:600 .68rem var(--mono)}.track{height:7px;background:#E9ECE7;border-radius:9px;overflow:hidden;margin:12px 0 8px}.track span{display:block;height:100%;width:0;background:var(--blue);border-radius:9px;transition:width .3s}.progress-meta{display:flex;justify-content:space-between;color:var(--muted);font:500 .61rem var(--mono)}.panel{margin-top:12px}.panel[hidden],.screen[hidden]{display:none}.step{color:var(--blue)}h2{font-size:clamp(1.4rem,5vw,2rem);letter-spacing:-.06em;line-height:1.05;margin:8px 0 9px}.intro{color:#596474;line-height:1.6;font-size:.88rem;margin:0 0 18px}.field{display:block;font-size:.82rem;font-weight:650;margin:17px 0 7px}input,select,textarea{width:100%;background:#fff;color:var(--ink);border:1px solid #C8CEC8;border-radius:9px;padding:12px;font:inherit;font-size:.88rem;min-height:46px}textarea{min-height:92px;resize:vertical;line-height:1.5}input:focus,select:focus,textarea:focus{outline:3px solid #2457D626;border-color:var(--blue)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:9px}.choice{display:flex;gap:9px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:10px;background:#F8F8F4;font-size:.8rem;cursor:pointer;line-height:1.35}.choice:has(input:checked){border-color:var(--blue);background:#EEF2FF}.choice input{width:17px;min-height:17px;height:17px;margin:1px 0 0;accent-color:var(--blue);flex:0 0 auto}.hint{font-size:.72rem;color:var(--muted);margin-top:8px;line-height:1.5}.dynamic-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dynamic-card{padding:12px;border:1px solid var(--line);border-radius:10px;background:#FAFAF7}.dynamic-card .field{margin-top:4px}.dynamic-card select,.dynamic-card textarea{font-size:.8rem}.flow-list{display:grid;gap:10px}.flow-item{display:grid;grid-template-columns:32px 1fr;gap:10px;align-items:start}.flow-num{width:28px;height:28px;display:grid;place-items:center;background:var(--night);color:var(--lime);font:600 .68rem var(--mono);border-radius:50%;margin-top:4px}.flow-item .field{margin:0 0 6px}.flow-item textarea{min-height:66px}.actions{display:flex;gap:9px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}button{border:0;border-radius:9px;padding:13px 17px;font:600 .69rem var(--mono);letter-spacing:.035em;cursor:pointer;min-height:46px}.primary{background:var(--blue);color:#fff;flex:1}.primary:hover{background:#1748bd}.secondary{background:transparent;color:var(--blue);border:1px solid #2457D666}.back{background:#EEF0EC;color:var(--ink)}button:disabled{opacity:.4;cursor:not-allowed}.result{display:none;margin-top:14px;border:1px solid #2457D655;padding:16px;border-radius:12px;background:#F1F4FF;line-height:1.6;font-size:.84rem}.result.show{display:block}.result h3{margin:0 0 6px;color:var(--blue);font-size:1.35rem;letter-spacing:-.04em}.result p{margin:6px 0;color:#465266}.result-actions{display:grid;gap:8px;margin-top:14px}.result-actions a{text-align:center;text-decoration:none}.result-actions .primary{display:block;padding:14px;border-radius:9px;font:600 .7rem var(--mono)}.diagnosis-box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px;margin:14px 0}.diagnosis-box .mono{color:var(--blue);margin-top:12px}.diagnosis-box .mono:first-child{margin-top:0}.diagnosis-box p{color:var(--ink);font-size:.88rem}.diagnosis-box ul{padding-left:20px;margin:8px 0}.diagnosis-box li{margin:6px 0;font-size:.84rem}.followup{border-top:1px solid #D7DCE8;margin-top:15px;padding-top:13px}.followup p{font-size:.8rem;color:#465266;line-height:1.55}.followup .mono{color:var(--blue);font-size:.66rem}.note{font-size:.7rem;color:var(--muted);line-height:1.5;margin-top:12px}.footer{text-align:center;color:var(--muted);font:500 .6rem var(--mono);margin-top:20px;letter-spacing:.06em;line-height:1.8}.required{color:var(--blue)}@media(max-width:560px){.grid,.choices,.dynamic-grid{grid-template-columns:1fr}.hero,.panel{padding:19px}.wrap{padding-top:16px}.actions button{width:100%}.mission{padding:14px}.hero h1{font-size:clamp(2.6rem,13vw,4rem)}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--display);-webkit-font-smoothing:antialiased}.wrap{width:min(820px,calc(100% - 32px));margin:auto;padding:22px 0 54px}.brand{display:flex;align-items:center;gap:12px;margin-bottom:20px}.mark{width:44px;height:44px;display:grid;place-items:center;background:var(--night);color:var(--lime);font-weight:700;letter-spacing:-.1em}.brand b{font-size:1rem;letter-spacing:-.04em}.brand small{display:block;color:var(--muted);margin-top:3px;font:500 .62rem var(--mono);letter-spacing:.05em}.hero,.mission,.panel{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:clamp(19px,4vw,29px)}.hero{position:relative;overflow:hidden;background:var(--night);color:#fff;border-color:var(--night)}.hero:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #2457D655;border-radius:50%;right:-110px;top:-130px;box-shadow:0 0 0 35px #2457D622,0 0 0 70px #2457D611}.eyebrow,.step,.mono{font:500 .66rem var(--mono);letter-spacing:.09em;text-transform:uppercase}.eyebrow{color:var(--lime)}.hero h1{position:relative;z-index:1;max-width:14ch;font-size:clamp(2.5rem,9vw,4.8rem);line-height:.91;letter-spacing:-.08em;margin:15px 0}.hero h1 span{color:var(--lime)}.hero p{position:relative;z-index:1;max-width:620px;color:#C5CCD7;line-height:1.65;font-size:.94rem}.hero .motto{position:relative;z-index:1;margin-top:18px;border-left:3px solid var(--lime);padding:10px 13px;background:#ffffff0d;font-weight:600;font-size:.88rem}.mission{margin-top:12px;padding:16px 19px}.mission-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.mission-name{font:600 .68rem var(--mono);letter-spacing:.06em}.xp{color:var(--blue);font:600 .68rem var(--mono)}.track{height:7px;background:#E9ECE7;border-radius:9px;overflow:hidden;margin:12px 0 8px}.track span{display:block;height:100%;width:0;background:var(--blue);border-radius:9px;transition:width .3s}.progress-meta{display:flex;justify-content:space-between;color:var(--muted);font:500 .61rem var(--mono)}.panel{margin-top:12px}.panel[hidden],.screen[hidden]{display:none}.step{color:var(--blue)}h2{font-size:clamp(1.4rem,5vw,2rem);letter-spacing:-.06em;line-height:1.05;margin:8px 0 9px}.intro{color:#596474;line-height:1.6;font-size:.88rem;margin:0 0 18px}.field{display:block;font-size:.82rem;font-weight:650;margin:17px 0 7px}input,select,textarea{width:100%;background:#fff;color:var(--ink);border:1px solid #C8CEC8;border-radius:9px;padding:12px;font:inherit;font-size:.88rem;min-height:46px}textarea{min-height:92px;resize:vertical;line-height:1.5}input:focus,select:focus,textarea:focus{outline:3px solid #2457D626;border-color:var(--blue)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:9px}.choice{display:flex;gap:9px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:10px;background:#F8F8F4;font-size:.8rem;cursor:pointer;line-height:1.35}.choice:has(input:checked){border-color:var(--blue);background:#EEF2FF}.choice input{width:17px;min-height:17px;height:17px;margin:1px 0 0;accent-color:var(--blue);flex:0 0 auto}.hint{font-size:.72rem;color:var(--muted);margin-top:8px;line-height:1.5}.dynamic-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.dynamic-card{padding:12px;border:1px solid var(--line);border-radius:10px;background:#FAFAF7}.dynamic-card .field{margin-top:4px}.dynamic-card select,.dynamic-card textarea{font-size:.8rem}.flow-list{display:grid;gap:10px}.flow-item{display:grid;grid-template-columns:32px 1fr;gap:10px;align-items:start}.flow-num{width:28px;height:28px;display:grid;place-items:center;background:var(--night);color:var(--lime);font:600 .68rem var(--mono);border-radius:50%;margin-top:4px}.flow-item .field{margin:0 0 6px}.flow-item textarea{min-height:66px}.actions{display:flex;gap:9px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}button{border:0;border-radius:9px;padding:13px 17px;font:600 .69rem var(--mono);letter-spacing:.035em;cursor:pointer;min-height:46px}.primary{background:var(--blue);color:#fff;flex:1}.primary:hover{background:#1748bd}.secondary{background:transparent;color:var(--blue);border:1px solid #2457D666}.back{background:#EEF0EC;color:var(--ink)}button:disabled{opacity:.4;cursor:not-allowed}.result{display:none;margin-top:14px;border:1px solid #2457D655;padding:16px;border-radius:12px;background:#F1F4FF;line-height:1.6;font-size:.84rem}.result.show{display:block}.result h3{margin:0 0 6px;color:var(--blue);font-size:1.35rem;letter-spacing:-.04em}.result p{margin:6px 0;color:#465266}.result-actions{display:grid;gap:8px;margin-top:14px}.result-actions a{text-align:center;text-decoration:none}.result-actions .primary{display:block;padding:14px;border-radius:9px;font:600 .7rem var(--mono)}.diagnosis-box{background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px;margin:14px 0}.diagnosis-box .mono{color:var(--blue);margin-top:12px}.diagnosis-box .mono:first-child{margin-top:0}.diagnosis-box p{color:var(--ink);font-size:.88rem}.diagnosis-box ul{padding-left:20px;margin:8px 0}.diagnosis-box li{margin:6px 0;font-size:.84rem}.followup{border-top:1px solid #D7DCE8;margin-top:15px;padding-top:13px}.followup p{font-size:.8rem;color:#465266;line-height:1.55}.followup .mono{color:var(--blue);font-size:.66rem}.brief-text{white-space:pre-line;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;font:.76rem/1.65 var(--mono);color:var(--ink);overflow-wrap:anywhere}.brief-text{white-space:pre-line;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;font:.76rem/1.65 var(--mono);color:var(--ink);overflow-wrap:anywhere}.note{font-size:.7rem;color:var(--muted);line-height:1.5;margin-top:12px}.footer{text-align:center;color:var(--muted);font:500 .6rem var(--mono);margin-top:20px;letter-spacing:.06em;line-height:1.8}.required{color:var(--blue)}@media(max-width:560px){.grid,.choices,.dynamic-grid{grid-template-columns:1fr}.hero,.panel{padding:19px}.wrap{padding-top:16px}.actions button{width:100%}.mission{padding:14px}.hero h1{font-size:clamp(2.6rem,13vw,4rem)}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -26,9 +26,9 @@
 <div class="motto">No necesitas saber de tecnología. Necesitamos entender cómo trabajas.</div>
 </section>
 <section class="mission" aria-label="Progreso del diagnóstico">
-<div class="mission-top"><span class="mission-name">PROGRESO DE MISIÓN</span><span class="xp" id="xp">0 / 400 XP</span></div>
+<div class="mission-top"><span class="mission-name">PROGRESO DE MISIÓN</span><span class="xp" id="xp">0 / 500 XP</span></div>
 <div class="track"><span id="bar"></span></div>
-<div class="progress-meta"><span id="stepLabel">ETAPA 01 DE 04</span><span id="percent">0%</span></div>
+<div class="progress-meta"><span id="stepLabel">ETAPA 01 DE 05</span><span id="percent">0%</span></div>
 </section>
 <form id="diagnostic" novalidate>
 <section class="panel screen" data-screen="0">
@@ -38,7 +38,8 @@
 <div><label class="field" for="business">Nombre del negocio <span class="required">*</span></label><input id="business" required placeholder="Ej. Autolavado El Rápido"></div>
 </div>
 <label class="field" for="type">Actividad principal <span class="required">*</span></label>
-<select id="type" required><option value="">Selecciona una opción</option><option>Restaurante / Taquería / Comida</option><option>Bar / Micheladas</option><option>Comercio / Tienda</option><option>Servicio</option><option>Taller / Automotriz</option><option>Profesional / Independiente</option><option>Otro</option></select>
+<select id="type" required><option value="">Selecciona una opción</option><option>Autolavado</option><option>Barbería / Estética</option><option>Casa de empeño</option><option>Restaurante / Taquería / Comida</option><option>Bar / Micheladas</option><option>Comercio / Tienda</option><option>Servicio</option><option>Taller / Automotriz</option><option>Profesional / Independiente</option><option>Otro</option></select>
+<label class="field" for="city">Ciudad <span class="required">*</span></label><input id="city" autocomplete="address-level2" required placeholder="Ej. Veracruz, Veracruz">
 <div class="grid">
 <div><label class="field" for="team">¿Cuántas personas participan en la operación?</label><select id="team"><option value="">Selecciona</option><option>Solo yo</option><option>2 a 3</option><option>4 a 6</option><option>7 a 10</option><option>Más de 10</option></select></div>
 <div><label class="field" for="volume">¿Cuánto trabajo atienden normalmente?</label><select id="volume"><option value="">Selecciona</option><option>1 a 5 servicios / pedidos al día</option><option>6 a 15 al día</option><option>16 a 30 al día</option><option>Más de 30 al día</option><option>Varía mucho</option></select></div>
@@ -81,12 +82,21 @@
 <label class="field" for="problem">Si pudieras eliminar un solo problema, ¿cuál sería?</label><textarea id="problem" placeholder="Descríbelo con tus palabras..."></textarea>
 <label class="field" for="goal">¿Cómo se vería un negocio funcionando mejor para ti?</label><textarea id="goal" placeholder="Ej. Tener todos los pedidos registrados, saber quién está atendiendo cada vehículo y cerrar caja sin dudas..."></textarea>
 <label class="field" for="priority">¿Qué tan urgente es resolverlo?</label><select id="priority"><option value="">Selecciona</option><option>Urgente: afecta la operación todos los días</option><option>Importante: quiero resolverlo pronto</option><option>Exploratorio: quiero conocer opciones</option></select>
-<div class="actions"><button class="back" type="button">← REGRESAR</button><button class="primary" id="finish" type="submit">COMPLETAR MISIÓN · +400 XP</button></div>
+<div class="actions"><button class="back" type="button">← REGRESAR</button><button class="primary next" type="button">DEFINIR MI PROYECTO →</button></div>
+</section>
+<section class="panel screen" data-screen="4" hidden>
+<div class="step">05 / BRIEF DE PROYECTO</div><h2>Ahora definimos qué necesitas.</h2><p class="intro">Con el diagnóstico ya entendemos el problema. Completa estos datos para convertirlo en un brief que MH AI LABS pueda revisar y llevar a una propuesta concreta. Puedes dejar respuestas sin definir.</p>
+<label class="field" for="timeline">¿Para cuándo te gustaría tener una solución?</label><select id="timeline"><option value="">Todavía no lo sé</option><option>Lo antes posible</option><option>Este mes</option><option>En 1 a 3 meses</option><option>Estoy explorando</option></select>
+<label class="field" for="budget">Presupuesto o forma de cotización</label><select id="budget"><option value="">Prefiero definirlo después</option><option>Prefiero platicarlo</option><option>Ya tengo un monto definido</option><option>Quiero una cotización primero</option></select>
+<label class="field" for="budgetAmount">Si ya tienes un monto, ¿cuál es?</label><input id="budgetAmount" placeholder="Opcional. Ej. $5,000 MXN">
+<label class="field" for="notes">¿Algo más que debamos saber?</label><textarea id="notes" placeholder="Condiciones, herramientas que ya utilizas, sucursales, fechas, funciones importantes o cualquier detalle que debamos considerar..."></textarea>
+<div class="actions"><button class="back" type="button">← REGRESAR</button><button class="primary" id="finish" type="submit">GENERAR MI DIAGNÓSTICO Y BRIEF · +500 XP</button></div>
 </section>
 </form>
 <section class="result" id="result" aria-live="polite">
 <div class="eyebrow">MISSION COMPLETE / MISIÓN 001</div><h3>Esto encontramos en tu negocio.</h3>
 <div class="diagnosis-box"><div class="mono">DIAGNÓSTICO PRELIMINAR</div><p id="diagnosisText"></p><div class="mono">SOLUCIÓN QUE RECOMENDAMOS EXPLORAR</div><ul id="recommendations"></ul><div class="mono">SIGUIENTE PASO</div><p id="nextStep"></p></div>
+<div class="diagnosis-box"><div class="mono">BRIEF DE PROYECTO · MH AI LABS</div><p id="briefText" class="brief-text"></p></div>
 <p id="resultSummary"></p><p><strong>400 XP obtenidos · Insignia: Explorador de procesos</strong></p>
 <div class="result-actions"><a class="primary" id="whatsapp" href="#" target="_blank" rel="noopener noreferrer">ENVIAR MI DIAGNÓSTICO A MH AI LABS ↗</a><button class="secondary" id="copy" type="button">COPIAR REPORTE COMPLETO</button></div>
 <div class="followup"><strong>¿Y después qué?</strong><p>El mensaje llegará al equipo de MH AI LABS. El reporte incluirá tu número de contacto. Una persona de MH deberá revisar el caso y responderte directamente por WhatsApp para validar el diagnóstico y explicarte la propuesta. No se envía una respuesta automática.</p><p class="mono" id="contactConfirm"></p></div>
@@ -128,12 +138,12 @@ host.insertAdjacentHTML("beforeend",html);
 });
 }
 function updateProgress(){
-const pct=Math.round((current/4)*100);bar.style.width=pct+"%";xp.textContent=(current*100)+" / 400 XP";stepLabel.textContent="ETAPA 0"+(current+1)+" DE 04";percent.textContent=pct+"%";
+const pct=Math.round((current/5)*100);bar.style.width=pct+"%";xp.textContent=(current*100)+" / 500 XP";stepLabel.textContent=current===4?"ETAPA 05 DE 05":"ETAPA 0"+(current+1)+" DE 05";percent.textContent=pct+"%";
 }
 function showScreen(n){current=n;screens.forEach((s,i)=>s.hidden=i!==n);updateProgress();window.scrollTo({top:0,behavior:"smooth"})}
 function val(id){return document.getElementById(id).value.trim()}
 function validate(n){
-if(n===0){if(!val("name")||!val("business")||!val("type")||!val("contact")){alert("Completa tu nombre, negocio, actividad y WhatsApp de contacto.");return false}const digits=val("contact").replace(/\D/g,"");if(digits.length<10||digits.length>15){alert("Revisa tu número de WhatsApp. Incluye lada y al menos 10 dígitos.");return false}}
+if(n===0){if(!val("name")||!val("business")||!val("type")||!val("city")||!val("contact")){alert("Completa tu nombre, negocio, actividad, ciudad y WhatsApp de contacto.");return false}const digits=val("contact").replace(/\D/g,"");if(digits.length<10||digits.length>15){alert("Revisa tu número de WhatsApp. Incluye lada y al menos 10 dígitos.");return false}}
 if(n===1){const chosen=selected("pains");if(!chosen.length){alert("Selecciona al menos un área que quieras mejorar.");return false}const missing=[...document.querySelectorAll('#painQuestions [data-kind="method"],#painQuestions [data-kind="break"]')].some(x=>!x.value.trim());if(missing){alert("Completa cómo gestionas cada área y qué dificultad aparece. Así podremos darte un diagnóstico real, no adivinanzas.");return false}}
 if(n===2){if(!["entry","register","assign","track","close"].some(id=>val(id))){alert("Describe al menos una parte del proceso real para poder mapearlo.");return false}}
 return true;
@@ -145,7 +155,7 @@ function makeDiagnosis(details,pains,impacts,map){
 const businessType=val("type"),manual=details.some(x=>/libreta|memoria|verbal|revisión visual|no hay|no se registra|a ojo/i.test(x.method)||/libreta|a ojo|verbal|memoria/i.test(map.map(y=>y.value).join(" ")));
 const hasCash=pains.some(x=>/caja|cobros|ventas/i.test(x))||impacts.includes("Dinero o cobros sin controlar");
 const hasOrders=pains.some(x=>/pedidos|atención/i.test(x));
-const hasTracking=/Taller|Automotriz/i.test(businessType)&&hasOrders;
+const hasTracking=/Taller|Automotriz|Autolavado/i.test(businessType)&&hasOrders;
 let diagnosis,steps=[];
 if(hasCash&&hasTracking){
 diagnosis="Hoy el negocio no tiene una trazabilidad continua entre cada vehículo, el servicio que solicitó, quién lo está realizando, su estado y el pago final. Los pedidos se registran de forma manual y el seguimiento depende de la supervisión visual. Esto dificulta saber qué trabajo está activo, qué falta por cobrar y cuánto ingresó realmente.";
@@ -168,12 +178,58 @@ const problem=val("problem")||"Hipótesis MH AI LABS: "+diagnosis;
 const goal=val("goal")||(hasCash&&hasTracking?"Tener un registro por vehículo que conecte servicio, responsable, estado y cobro, además de un corte diario confiable.":"Centralizar la información de "+pains.join(", ").toLowerCase()+" y establecer seguimiento claro, responsables y registros consultables.");
 return {diagnosis,steps,next,problem,goal};
 }
+function buildBrief(analysis){
+const type=val("type");
+let reference="Solución a medida según el proceso diagnosticado.";
+if(/Autolavado/i.test(type))reference="Autolavado OS como referencia de producto; versión y alcance por validar.";
+else if(/Barbería|Estética/i.test(type))reference="PWA para barbería como referencia de solución; alcance por validar.";
+else if(/Casa de empeño/i.test(type))reference="Sistema para casa de empeño en diseño; no se presenta como producto terminado.";
+return [
+"BRIEF DE PROYECTO · MH AI LABS",
+"Fecha: "+new Date().toLocaleDateString("es-MX"),
+"",
+"NEGOCIO",
+"Nombre: "+val("business"),
+"Giro: "+type,
+"Ciudad: "+val("city"),
+"Equipo: "+(val("team")||"No especificado"),
+"Volumen: "+(val("volume")||"No especificado"),
+"",
+"SITUACIÓN ACTUAL",
+"Herramientas: "+(val("tools")||"Por confirmar"),
+"Áreas prioritarias: "+selected("pains").join(", "),
+"Problema principal: "+analysis.problem,
+"Impacto: "+(selected("impacts").join(", ")||"Por validar"),
+"",
+"QUÉ PROPONEMOS EXPLORAR",
+...analysis.steps.map((s,i)=>(i+1)+". "+s),
+"Referencia: "+reference,
+"",
+"ALCANCE PRELIMINAR",
+"Diagnóstico y definición inicial. Funciones, entregables, integraciones y límites se confirman después de validar el proceso.",
+"",
+"TIEMPOS Y PRESUPUESTO",
+"Plazo deseado: "+(val("timeline")||"Por definir"),
+"Presupuesto: "+(val("budget")||"Prefiere definirlo después"),
+"Monto indicado: "+(val("budgetAmount")||"No proporcionado"),
+"",
+"CONTACTO",
+val("name")+" · "+val("contact"),
+"",
+"NOTAS ADICIONALES",
+val("notes")||"Sin notas adicionales.",
+"",
+"SIGUIENTE PASO",
+"MH AI LABS revisará el diagnóstico y el brief, contactará al responsable por WhatsApp para validar requisitos y preparará una propuesta de alcance, tiempos y costo."
+].join("\n");
+}
 function buildReport(){
 const pains=selected("pains"),impacts=selected("impacts"),map=processMap();
 const details=pains.map((p,i)=>{const fields=[...document.querySelectorAll('[data-pain="'+p+'"]')];return {pain:p,method:(fields.find(x=>x.dataset.kind==="method")||{}).value||"",breakdown:(fields.find(x=>x.dataset.kind==="break")||{}).value||"",owner:(fields.find(x=>x.dataset.kind==="owner")||{}).value||""}});
 const filled=map.filter(x=>x.value);
 const unknown=map.filter(x=>!x.value).map(x=>x.label);
 const analysis=makeDiagnosis(details,pains,impacts,map);
+const brief=buildBrief(analysis);
 const inferred=[];
 if(details.some(x=>/libreta|memoria|verbal|revisión visual|no hay|no se registra/i.test(x.method)))inferred.push("Dependencia de registros manuales o información no centralizada");
 if(details.some(x=>/se pierde|se duplic|no queda claro|no hay seguimiento|tarde|no se sabe/i.test(x.breakdown)))inferred.push("Riesgo de pérdida de información, duplicidad o falta de seguimiento");
@@ -181,7 +237,7 @@ if(impacts.includes("Dinero o cobros sin controlar"))inferred.push("Necesidad de
 if(impacts.includes("Sobrecarga del personal"))inferred.push("Posible concentración de tareas o dependencia de personas clave");
 const status=(v)=>v?"Identificado":"Pendiente de documentar";
 let out="🔔 *NUEVO LEAD + DIAGNÓSTICO · MH AI LABS*\n";
-out+="━━━━━━━━━━━━━━━━━━━━\n\n👤 *1. CONTACTO DEL NEGOCIO*\n• Responsable: "+val("name")+"\n• Negocio: "+val("business")+"\n• Actividad: "+val("type")+"\n• WhatsApp del cliente: "+val("contact")+"\n• Equipo: "+(val("team")||"No especificado")+"\n• Volumen: "+(val("volume")||"No especificado")+"\n";
+out+="━━━━━━━━━━━━━━━━━━━━\n\n👤 *1. CONTACTO DEL NEGOCIO*\n• Responsable: "+val("name")+"\n• Negocio: "+val("business")+"\n• Actividad: "+val("type")+"\n• Ciudad: "+val("city")+"\n• WhatsApp del cliente: "+val("contact")+"\n• Equipo: "+(val("team")||"No especificado")+"\n• Volumen: "+(val("volume")||"No especificado")+"\n";
 out+="\n🔎 *2. ÁREAS CON FRICCIÓN*\n"+pains.map(p=>"• "+p).join("\n")+"\n";
 out+="\n🧰 *3. CÓMO SE TRABAJA HOY*\n";
 details.forEach(d=>{out+="\n*"+d.pain+"*\n• Herramienta / método: "+(d.method||"Pendiente") +"\n• Dificultad reportada: "+(d.breakdown||"Pendiente")+"\n• Responsable: "+(d.owner||"No identificado")+"\n"});
@@ -195,9 +251,10 @@ out+="\n📌 *9. INFORMACIÓN PENDIENTE*\n";
 const pending=[];if(unknown.length)pending.push("Etapas del flujo: "+unknown.join(", "));if(!val("frequency"))pending.push("Frecuencia del problema");if(!val("priority"))pending.push("Nivel de prioridad");
 out+=(pending.length?pending.map(x=>"• "+x).join("\n"):"• Sin pendientes críticos declarados.")+"\n";
 out+="\n*SIGUIENTE PASO RECOMENDADO*\nValidar el flujo con el responsable, cuantificar el impacto y definir una mejora viable antes de seleccionar herramientas o automatizaciones.\n";
+out+="\n\n📄 *10. BRIEF DE PROYECTO*\n"+brief+"\n";
 out+="\nMH AI LABS\n*Primero encontramos el problema. Después construimos la solución.*";
 out+="\n\n💬 *BORRADOR DE RESPUESTA PARA EL CLIENTE*\nHola "+val("name")+", gracias por compartir cómo funciona "+val("business")+". Identificamos una oportunidad para mejorar: "+analysis.diagnosis+" La recomendación inicial es: "+analysis.steps.slice(0,2).join(" ")+" El siguiente paso es validar contigo el proceso y preparar una propuesta acorde a tu operación. Equipo MH AI LABS.";
-return {text:out,pains,filled,inferred,pending,analysis};
+return {text:out,pains,filled,inferred,pending,analysis,brief};
 }
 document.querySelectorAll(".next").forEach(btn=>btn.addEventListener("click",()=>{if(validate(current)){if(current===1)renderPainQuestions();showScreen(current+1)}}));
 document.querySelectorAll(".back").forEach(btn=>btn.addEventListener("click",()=>showScreen(Math.max(0,current-1))));
@@ -206,12 +263,13 @@ document.getElementById("diagnostic").addEventListener("submit",e=>{
 e.preventDefault();if(!validate(3))return;
 const r=buildReport();report=r.text;
 document.getElementById("diagnosisText").textContent=r.analysis.diagnosis;
+document.getElementById("briefText").textContent=r.brief;
 const list=document.getElementById("recommendations");list.innerHTML="";r.analysis.steps.forEach(s=>{const li=document.createElement("li");li.textContent=s;list.appendChild(li)});
 document.getElementById("nextStep").textContent=r.analysis.next;
 document.getElementById("contactConfirm").textContent="WHATSAPP DE CONTACTO REGISTRADO: "+val("contact");
-document.getElementById("resultSummary").textContent="Detectamos "+r.pains.length+" área(s) con fricción. El reporte incluye una lectura del problema, una recomendación inicial y tus datos para que MH AI LABS pueda dar seguimiento.";
+document.getElementById("resultSummary").textContent="Detectamos "+r.pains.length+" área(s) con fricción. Ya tienes un diagnóstico y un brief de proyecto con contexto, alcance preliminar, tiempos, presupuesto y datos de contacto.";
 document.getElementById("result").classList.add("show");
-bar.style.width="100%";xp.textContent="400 / 400 XP";stepLabel.textContent="MISIÓN COMPLETADA";percent.textContent="100%";
+bar.style.width="100%";xp.textContent="500 / 500 XP";stepLabel.textContent="MISIÓN COMPLETADA";percent.textContent="100%";
 document.getElementById("whatsapp").href="https://wa.me/"+WA+"?text="+encodeURIComponent(report);
 document.getElementById("result").scrollIntoView({behavior:"smooth",block:"start"});
 });
