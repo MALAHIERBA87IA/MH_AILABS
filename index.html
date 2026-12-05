@@ -47,7 +47,7 @@ button{font:inherit}
 img,svg{max-width:100%}
 ::selection{background:var(--mh-lime);color:var(--mh-night)}
 :focus-visible{outline:3px solid var(--mh-blue);outline-offset:4px}
-.container{width:min(var(--container),100% - var(--gutter)*2);margin-inline:auto}
+.container{width:min(var(--container),calc(100% - var(--gutter) - var(--gutter)));margin-inline:auto}
 .eyebrow{display:flex;align-items:center;gap:.65rem;font:500 .68rem/1.4 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mh-muted)}
 .eyebrow:before{content:"";width:1.35rem;height:2px;background:var(--mh-blue)}
 .kicker{font:500 .68rem/1.4 var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
@@ -268,10 +268,10 @@ img,svg{max-width:100%}
   <div class="product-panel">
    <div class="product-intro reveal"><span class="kicker">MH / PRODUCT LAB</span><h3>Menos vueltas. Mejor operación.</h3><p>Exploramos soluciones para organizar clientes, cotizaciones, citas, inventario y tareas administrativas. Cada herramienta pasa por validación antes de presentarse como producto disponible.</p><a class="btn btn-lime" href="#contacto">Proponer una solución ↗</a></div>
    <div class="product-list">
-    <div class="product-row reveal"><div><strong>Gestión de clientes y seguimiento</strong><small>Organización de contactos y oportunidades.</small></div><span class="status">En exploración</span></div>
-    <div class="product-row reveal"><div><strong>Citas, pedidos y solicitudes</strong><small>Registro y seguimiento de atención.</small></div><span class="status">En exploración</span></div>
-    <div class="product-row reveal"><div><strong>Cotizaciones y control operativo</strong><small>Flujos para ordenar información y tareas.</small></div><span class="status">En exploración</span></div>
-    <div class="product-row reveal"><div><strong>Inventario y reportes</strong><small>Visibilidad de existencias y movimientos.</small></div><span class="status">En exploración</span></div>
+    <div class="product-row reveal"><div><strong>Gestión de clientes y seguimiento</strong><small>Organización de contactos y oportunidades.</small></div><span class="status">Concepto</span></div>
+    <div class="product-row reveal"><div><strong>Citas, pedidos y solicitudes</strong><small>Registro y seguimiento de atención.</small></div><span class="status">Concepto</span></div>
+    <div class="product-row reveal"><div><strong>Cotizaciones y control operativo</strong><small>Flujos para ordenar información y tareas.</small></div><span class="status">Concepto</span></div>
+    <div class="product-row reveal"><div><strong>Inventario y reportes</strong><small>Visibilidad de existencias y movimientos.</small></div><span class="status">Concepto</span></div>
    </div>
   </div>
  </div>
