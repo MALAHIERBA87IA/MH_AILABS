@@ -47,7 +47,7 @@ button{font:inherit}
 img,svg{max-width:100%}
 ::selection{background:var(--mh-lime);color:var(--mh-night)}
 :focus-visible{outline:3px solid var(--mh-blue);outline-offset:4px}
-.container{width:min(var(--container),calc(100% - var(--gutter) - var(--gutter)));margin-inline:auto}
+.container{width:min(var(--container),calc(100% - var(--gutter) - var(--gutter)));margin-inline:auto}\n.skip-link:focus{position:fixed!important;z-index:100;left:1rem!important;top:1rem!important;width:auto!important;height:auto!important;overflow:visible!important;padding:.8rem 1rem;background:var(--mh-lime);color:var(--mh-night);font:600 .75rem var(--font-mono);border-radius:.4rem}
 .eyebrow{display:flex;align-items:center;gap:.65rem;font:500 .68rem/1.4 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mh-muted)}
 .eyebrow:before{content:"";width:1.35rem;height:2px;background:var(--mh-blue)}
 .kicker{font:500 .68rem/1.4 var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
@@ -145,7 +145,7 @@ img,svg{max-width:100%}
 .manifesto h2 span{color:var(--mh-blue)}
 .manifesto-copy{max-width:44rem}
 .manifesto-copy p{margin:0 0 1.1rem;color:#aab7c8;font-size:1rem;line-height:1.8}
-.contact-panel{display:grid;grid-template-columns:1fr auto;align-items:end;gap:2rem;padding:clamp(1.5rem,4vw,3rem);background:var(--mh-lime);border-radius:var(--radius);color:var(--mh-night)}
+.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}\n.faq-item{border:1px solid var(--mh-border);border-radius:.75rem;background:rgba(255,255,255,.42);padding:1.1rem 1.2rem}\n.faq-item summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-weight:600;letter-spacing:-.02em}\n.faq-item summary::-webkit-details-marker{display:none}\n.faq-item summary:after{content:'+';color:var(--mh-blue);font:500 1.2rem var(--font-mono)}\n.faq-item[open] summary:after{content:'−'}\n.faq-item p{margin:.8rem 0 0;color:var(--mh-muted);font-size:.88rem;line-height:1.7}\n.contact-panel{display:grid;grid-template-columns:1fr auto;align-items:end;gap:2rem;padding:clamp(1.5rem,4vw,3rem);background:var(--mh-lime);border-radius:var(--radius);color:var(--mh-night)}
 .contact-panel h2{max-width:12ch;margin:.8rem 0;font-size:clamp(2.6rem,6vw,5rem);line-height:.9;letter-spacing:-.08em}
 .contact-panel p{max-width:35rem;color:#35421d;line-height:1.65}
 .contact-actions{display:flex;flex-wrap:wrap;gap:.6rem}
@@ -179,7 +179,7 @@ img,svg{max-width:100%}
  .project-card{min-height:16rem}
  .lab-grid{grid-template-columns:1fr 1fr}
  .process-grid{grid-template-columns:1fr 1fr;gap:1.5rem 1rem}
- .contact-panel{grid-template-columns:1fr;align-items:start}
+ .contact-panel{grid-template-columns:1fr;align-items:start}.faq-list{grid-template-columns:1fr}
  .footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}
  .mobile-cta{position:fixed;z-index:40;display:flex;bottom:0;left:0;right:0;padding:.65rem var(--gutter) calc(.65rem + env(safe-area-inset-bottom));background:rgba(245,245,240,.94);backdrop-filter:blur(14px);border-top:1px solid var(--mh-border)}
  .mobile-cta .btn{width:100%}
@@ -319,10 +319,26 @@ img,svg{max-width:100%}
  </div>
 </section>
 
+<section class="section" id="preguntas">
+ <div class="container">
+  <div class="section-head reveal"><div><div class="eyebrow">08 / Preguntas frecuentes</div><h2>Antes de construir, aclaremos.</h2></div><p>Trabajamos con alcances y condiciones definidos. Estas respuestas explican cómo comenzar y qué esperar.</p></div>
+  <div class="faq-list">
+   <details class="faq-item reveal"><summary>¿Qué tipo de soluciones desarrolla MH AI LABS?</summary><p>Trabajamos con inteligencia artificial aplicada, automatización, desarrollo web y PWA, branding, producción creativa y consultoría tecnológica. El alcance depende de la necesidad y la viabilidad del proyecto.</p></details>
+   <details class="faq-item reveal"><summary>¿Necesito saber usar inteligencia artificial?</summary><p>No. Primero entendemos el problema y proponemos una solución que puedas utilizar. Explicamos el funcionamiento y los requisitos antes de comenzar.</p></details>
+   <details class="faq-item reveal"><summary>¿Pueden trabajar con negocios pequeños?</summary><p>Sí. El tamaño del negocio no determina por sí solo la solución. Revisamos el problema, los recursos disponibles y el presupuesto para definir un alcance realista.</p></details>
+   <details class="faq-item reveal"><summary>¿Cuánto cuesta un proyecto?</summary><p>Depende del alcance, la complejidad, las integraciones y los entregables. Después del diagnóstico podemos preparar una propuesta con costos y condiciones definidos.</p></details>
+   <details class="faq-item reveal"><summary>¿Pueden conectar herramientas que ya utilizo?</summary><p>Podemos evaluar integraciones con servicios existentes. La viabilidad depende de sus APIs, permisos, planes y límites técnicos. No prometemos conexiones sin revisarlas primero.</p></details>
+   <details class="faq-item reveal"><summary>¿Quién conserva la propiedad del proyecto?</summary><p>La propiedad, licencias, accesos, archivos fuente y derechos de uso se establecen por escrito en la propuesta o contrato antes del desarrollo.</p></details>
+   <details class="faq-item reveal"><summary>¿Ofrecen mantenimiento y soporte?</summary><p>Puede incluirse como parte del alcance o contratarse por separado. Definimos tiempos, responsabilidades y costos antes de la entrega.</p></details>
+   <details class="faq-item reveal"><summary>¿Cómo protegen la información de mi negocio?</summary><p>Solicitamos únicamente la información necesaria, acordamos accesos y permisos y definimos cómo se manejarán los datos según el proyecto. No compartas contraseñas por formularios o chats abiertos.</p></details>
+  </div>
+ </div>
+</section>
+
 <section class="section" id="diagnostico">
  <div class="container">
   <div class="contact-panel reveal">
-   <div><div class="eyebrow" style="color:#35421d">08 / El siguiente paso</div><h2>Hay algo que construir.</h2><p>Cuéntanos qué está pasando en tu negocio o qué idea quieres desarrollar. Empezamos por entenderlo y después definimos el camino.</p></div>
+   <div><div class="eyebrow" style="color:#35421d">09 / El siguiente paso</div><h2>Hay algo que construir.</h2><p>Cuéntanos qué está pasando en tu negocio o qué idea quieres desarrollar. Empezamos por entenderlo y después definimos el camino.</p></div>
    <div class="contact-actions"><a class="btn btn-dark" href="/diagnostico.html">Iniciar diagnóstico ↗</a><a class="btn btn-outline" style="border-color:#35421d;color:#071426" href="https://wa.me/522296053176?text=Hola%2C%20MH%20AI%20LABS.%20Quiero%20platicar%20sobre%20una%20soluci%C3%B3n." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div>
   </div>
  </div>
